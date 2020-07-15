@@ -3,7 +3,7 @@
 
 ![confirmed-case in Korea](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/public-mask/images/confirmed-case.png)
 
-#마스크 분류
+# 마스크 분류
 
 식품의약품안전처 (Ministry of Food and Drug Safety)는 황사방지 및 방역용 마스크의 규격을 제정하고 (2009년 7월), 2104년 11월부터 보건용 마스크의 기준 규격에 대한 가이드라인을 지속적으로 개정하고 있다. 
 
