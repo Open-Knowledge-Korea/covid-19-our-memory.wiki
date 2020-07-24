@@ -41,3 +41,5 @@
 	* 전체: 고용동향(1월-6월)에서 전체 취업자 수, 고용률, 실업자 수, 실업률 수치, 일시휴직자, 확산실업률을 정리해 시각화한 자료
 
 	* 산업별: 고용동향(1월-6월)에서 산업별 취업자 증감률을 정리해 시각화한 자료
+
+# [환경 데이터 ](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/environment)
