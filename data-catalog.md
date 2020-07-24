@@ -1,4 +1,4 @@
-# 사회 데이터
+# 사회 데이터 [링크](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/society)
 
 * 기타 폴더 : 
 	* 고용 : 2020.01-2020.06 고용 현황(연령별, 교육정도, 산업별)
