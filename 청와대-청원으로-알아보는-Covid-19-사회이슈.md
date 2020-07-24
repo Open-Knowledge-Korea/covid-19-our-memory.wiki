@@ -19,7 +19,7 @@
 ### 핵심 토픽 시각화 
 * 2월
 
-![wordcloudimage2]
+![wordcloudimage2](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages2.gif)
   
 1월 20일, 국내에서도 신종 코로나바이러스 [첫 확진자](https://www.doctorsnews.co.kr/news/articleView.html?idxno=133009)가 나오면서 바이러스에 대한 인식이 높아졌다. 이 시기에는 COVID-19, 코로나 바이러스라는 정식 명칭이 공용화 되기 이전이었기 때문에 청원 글 데이터에서도 '코로나'라는 단어는 아직 등장하지 않고, 우한 폐렴을 지칭하는 ‘우한’ 단어가 많이 등장하는 것을 볼 수 있다. 이 시기에 가장 많은 청원 동의를 얻은 청원은 [중국인 입국 금지](https://www1.president.go.kr/petitions/584593)에 대한 것이다. 중국에서 코로나 바이러스가 시작되었다고 보도된 만큼 중국에 대한 청원글 또한 많아 핵심 키워드로 등장했으며 이들에 대한 [혐오 발언](http://www.hani.co.kr/arti/society/society_general/925828.html#csidx718b2e69019e2da9a95b16aa7a3a46b)도 등장했다.
   ‘우한 폐렴’, ‘중국 바이러스’ 등의 명칭이 특정 지역, 집단을 낙인찍는다는 문제의식이 공유된 후 사람들 사이에서 이를 대체할 명칭으로 ‘신종 코로나 바이러스’를 이용하기 시작했다. 2월 11일 WHO는 바이러스의 공식 명칭을 [COVID-19](ttp://www.monews.co.kr/news/articleView.html?idxno=208240)으로 결정했다. 또한 해외 한인들이 코로나 감염 위험 및 인종차별에 처한다는 소식으로 정부에 대해 한인들을 전세기를 활용해 입국추진해달라는 요청하는 국민 청원이 있었다. 코로나 감염 방지를 위해 마스크 수요가 폭등하면서 ‘마스크 대란'이 일어났다.
