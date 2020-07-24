@@ -27,16 +27,22 @@
 
 * 3월
 
+![wordcloudimage3](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages3.gif)
+
 코로나 용어 사용이 공용화 되기 시작하면서 코로나 단어를 포함한 청원이 등장하기 시작했다. 또한 [마스크 대란이 이어지던 시기](https://www.hankookilbo.com/News/Read/202003041175716540)로, 마스크 물량 수요가 늘면서 마스크 공급에 대한 정부의 대책 마련 촉구, 가격 조절, 마스크 사재기 규제 등에 대한 내용을 담은 청원이 많았다. 마스크 공적 판매가  시작된지 일주일 째 되던 시기였으나 [수요와 공급이 불안정](https://www.yna.co.kr/view/MYH20200304004400038)하였고 취약계층([장애인](https://www.ytn.co.kr/_ln/0103_202004201443158275), [노약자](https://www.asiae.co.kr/article/2020030610124157123)),[일부 노동층](https://www.donga.com/news/Society/article/all/20200309/100080157/1)에 대한 마스크 공급에 대한 대책 마련이 미비하여 이에 대한 청원 요구가 있었다.
 한편 교육부의 [전국 학원에 휴업 권고](https://www.yna.co.kr/view/AKR20200309116000004)에 따라 학원들이 잇달아 문을 닫으면서 청원에서 학원 지원책 요구가 증가했다. 또한 개학이 연기되고 [어린이집 휴원이 연장](https://biz.chosun.com/site/data/html_dir/2020/03/12/2020031201212.html)되면서 아이를 맡길 곳이 없는 맞벌이 부부가 고충을 토로하는 내용과 더불어 가족돌봄 휴가를 쓰게 해달라"라는 내용의 청원이 등장했다.
 
   
 * 4월
 
+![wordcloudimage4](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages4.gif)
+
 4월 9일 고3, 중3 학생들이 개학하고, 4월 16일 중3, 고3에 이어서 모든 중고등학생의 온라인 개학이 실시되었다. 전국 초·중·고교의 사상 첫 온라인 개학을 앞두고 화상수업에 필요한 장비인 '웹캠'(컴퓨터용 카메라)을 찾는 사람이 늘면서 [웹캠 품절 대란](https://www.news1.kr/articles/?3893836)이 일었고, 화상 수업에 필요한 장비들을 구비하는 것에 어려움이 있는 [저소득층에 대한 우려가 표출](https://news.joins.com/article/23745996)되기도 하였다. 또한 첫 시행에 시스템 불안 등 [문제점]((http://www.edujin.co.kr/news/articleView.html?idxno=32740))과 더불어 [장애학생을 위한 준비 미흡](http://beminor.com/detail.php?number=14577) 문제가 제기되면서 이에 대해 해결안을 요구하는 청원과 초등학생에 대한 개학 촉구 청원도 진행되었다. 
 
 
 * 5월
+
+![wordcloudimage5](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages5.gif)
 
 5월 7일 용인 66번 확진자를 시작으로 이태원 클럽발 집단감염이 시작되었다. 확진자의 동선이 공개되면서 일부 언론은 해당 클럽을 ‘성소수자’ 클럽이라고 보도했고, 확진자의 성정체성이 강제로 공개되었다. 이태원 클럽에 관한 청원에서는 코로나 팬데믹 상황에서 클럽을 방문한 확진자들에 대한 비난성 글과 확진자의 성정체성을 아웃팅한 언론 및 지자체 대응이 성소수자 혐오를 부추긴다며 이에 대해 비판하는 글이 팽팽히 맞섰다. 일부 청원에서는 확진자 동선 공개가 확진자의 인권을 침해한다며 익명성 검사 도입의 필요성을 제기했다. 또한 이태원 클럽발 집단감염으로 유흥업소 폐쇄 요구가 높아졌다. 
 한편 이태원 클럽발 코로나 집단감염으로 초,중,고등학생의 등교연기 요구가 커졌다. 5월 11일, 교육부는 등교를 일주일씩 연기한다고 발표했으며 수능과 수시 일정의 변화는 없다고 밝혔다. 이에 5월 20일부터 고3, 중3이 먼저 등교를 시작했으며 고3 학생들은 시국을 반영한 새로운 입시정책이 필요하다고 요구했다.
@@ -45,10 +51,14 @@
 
 * 6월
 
+![wordcloudimage6](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages6.gif)
+
 6월의 ‘아이' 키워드는 아동 학대 사건에 대해 엄중한 처벌을 요구하는 청원과 관련된다. 9시간 동안 가방에 갇혀 있던 아이가 숨지는 사건이 알려지면서 여타 가정폭력과 아동학대 관련 사건들에 대한 심각성이 제기되었다. 코로나19로 인해 지자체의 인력 부족으로 사회 취약계층 모니터링에 소홀했다는 지적도 제시되었다.  
 개학에 대한 우려가 지속되는 가운데 한편으로는 각종 자격증 시험이 취소되고 줄줄이 연기됨에 따라  [공무원 시험의 연기를 요청](https://www.sedaily.com/NewsVIew/1Z2Q1VKC3H)하는 청원이 등장하기도 하였으며, 이와는 반대로 시험 연기를 참을 수 없으니 재개시켜달라는 요구도 존재했다. 
 
 * 7월
+
+![wordcloudimage7](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages7.gif)
 
 [국내 코로나 바이러스 감염증 집단발병의 주요 진원지로 방문판매업체가 지목](https://biz.chosun.com/site/data/html_dir/2020/07/09/2020070900981.html)되었다. 감염자들이 방문판매을 통해 코로나에 전염된 뒤, 성당·교회·절 등 종교시설을 비롯해 일상반경에서 다시 코로나 전파를 일으키는 식으로 감염이 이루어졌다.
 이와 관련해 노년층의 여가 부족, 빈곤, 다단계 업체의 방역 부실 등의 문제가 가시화되었다. 그간 일용직으로 생계를 꾸리던 노년층이 일이 끊기자 방문판매업으로 전향하였고, 그 과정에서 노년층을 중심으로 감염이 발생한 것이 아니냐는 지적이 제기되었다. 
