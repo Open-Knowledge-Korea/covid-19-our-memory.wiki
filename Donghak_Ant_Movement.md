@@ -1,8 +1,6 @@
 # 동학개미운동
 
  동학개미운동은 3월 6일 유튜브 채널 '소소하게크게'에서 ['동학개미운동! 10조 매수, 개인투자자들의 혁명, 이번엔 다르다'](https://www.youtube.com/watch?v=p6HfV5o20Tk) 개인 투자자들의 순매수 증가를 동학농민운동(동학혁명)에 비유되어 나온 신조어다. 3월 13일 뉴스1에서 [''삼성전자 이삭줍기''동학개미운동'패러디 봇물...기회는 지금?'](https://www.news1.kr/articles/?3871793) 에서 처음 기사화되었다.
- 
-![](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/imf_kospi.PNG)
 
  비유의 원개념인 동학농민운동은 조선 제 26대 고종 대 1894년 1월 10일부터 4월 27일, 그리고 같은 해 9월 총 2번 일어난 한국 역사 최초의 시민혁명이다. 이 운동은 외세에 맞서고, 평등사상을 바탕으로 봉건질서를 무너뜨리려 했다. 동시에 제도적으로 계급을 철폐를 꾀했다. 반외세, 반봉건의 자주 정치조직이었다는데 의의가 있다.
 출처: 박영규[한권으로 읽는 조선왕조실록].2011. 508~513쪽.
@@ -13,13 +11,26 @@
  ## 2. [IMF기간 KOSPI](https://news.mt.co.kr/mtview.php?no=2020040317504957221&outlink=1&ref=%3A%2F%2F)
  특히 경제위기 상황에서 이런 장면이 많이 나타났다. imf 시기 1997년 8월 700선을 웃돌던 코스피는 외환위기가 본격화된 10월 400선까지 떨어졌다. 이때 외국인 투자자는 2008년 1월 당시 최대 기록으로 -10조 5005억원을 순매도하며 증시 하락을 부추겼다. 기관과 개인이 대거 저가 매수에 나섰지만 코스피는 이듬해 6월 구조조정 타격에 200선까지 하락했다.
 
+<img src="https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/imf_kospi.PNG" width="50%" height="30%">
+
  ## 3. Covid-19 기간 KOSPI 지수
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_kospi.PNG width="50%" height="30%">
+
  ### 3-1. 1월~ 2월
  2020년 1월까지만 해도 KOSPI 지수는 2200선을 넘었다. 하지만 외국인투자자와 기관투자자들이 대량으로 빠져나가면서 3월 19일에는 1500선 밑으로 하락했다. 코스피가 1500선 아래로 떨어진 것은 2008년 금융 위기로 인한 2009년 이후 10년 8개월 만에 처음이다. 
 
  ### 3-2. [3.11. WHO Covid-19 Pandamic 선언 이후 KOSPI 투자자별 순매수](https://news.mt.co.kr/mtview.php?no=2020040317504957221&outlink=1&ref=%3A%2F%2F)
+
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_kospi_purchase_march2.PNG width="50%" height="30%">
+
  #### 3-2-1. 외국인, 기관 투자자
  KOSPI지수는 급격하게 하락했다. 원인으로는 외국인과 기관 투자자의 기록적인 매도에 있다. 3월 한달 동안 주식과 ETF를 합쳐 외국인 투자자는 -11조 9431억원을 순매수해 외국인 월간 최대 순매도 기록을 세웠다. 기관 투자자도 올해 1월부터 3월까지 -14조 8512억원을 순매수하며 누적 최대 순매도 기록을 세웠다.
+
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_kospi_agency_purchase.PNG width="50%" height="30%">
+
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_kospi_foreigner_purchase.PNG width="50%" height="30%">
+
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/foreigner_portion_of_KOSPI.PNG width="50%" height="30%">
 
  #### 3-2-2. 개인투자자
  반대로 개인투자자는 기록적으로 순매수했다. 올해 3월까지 주식과 ETF시장에 순매수한 금액은 총 28조 2904억원이다. 2015년부터 2019년까지 5년간 국내 주식, ETF 시장에 투자한 누적 순매수가 약 30조원, 외국인 투자자의 최근 8년간 누적 순매수 29조 8654억과 비슷한 규모다. 또, 개인투자자들은 3월 한달에만 14조 9707억원을 순매수했다. 이전 최고 기록은 2013년 외국인 투자자가 세운 월간 순매수 8조 6426억원이다.
@@ -30,9 +41,17 @@
  개인투자자들은 올해 **거래량**으로는 **삼성전자, 한화생명, 삼성중공업, 한국전력, 삼성전자우, 기업은행**을 순매수했다.
  **거래 대금** 순으로는 **삼성전자, 삼성전자우, SK하이닉스, NAVER, 한국전력, SK, 현대차, 신한지주, 카카오 등**을 순매수 했다. 특히 **삼성전자를 약 7조 5265억원 순매수** 하여 같은 기간 **개인 순매수의 22.32%**를 차지했다.
  
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_indi_purchase_amount_ascending.PNG width="50%" height="30%">
+
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_indi_purchase_price_ascending.PNG width="50%" height="30%">
+
  ### 4-2. 3월
  특히 변동성이 가장 컸던 **3월 한달 개인 순매수 거래량**은 **삼성전자, 삼성중공업, 한화생명, 삼성전자우, 한국전력, 삼성 엔지니어링, 현대차, 하나니켈 1호, 신한지주** 순이었다.
  같은 기간 **거래 대금 순**으로는 **삼성전자, 현대차, 삼성전자우, SK하이닉스, 삼성SDI, LG화학, SK이노베이션, 한국전력, 카카오, 신한지주** 순이었다. 특히 **삼성전자는 약 4조 9천500억원 순매수 하여 개인 순매수 금액의 44.32%**를 기록했다.
+
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_indi_purchase_amount_ascending_march.PNG width="50%" height="30%">
+
+<img src=https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/economy/Donghak_Ant_Movement/covid19_indi_purchase_price_ascending_march.PNG width="50%" height="30%">
 
  ### 4-3. 개인투자자들의 우량주 중심 투자 경향
  [올해 1월부터 7월까지, 그리고 변동성이 가장 컸던 3월 개인투자자들은 주로 시가총액이 높은 기업들의 주식을 매수했다.](https://finance.daum.net/domestic/market_cap?view=pc) 2020년 7월 21일 기준 코스피 순위는 삼성전자, SK하이닉스, 삼성바이오로직스, NAVER, 셀트리온, 삼성전자우, LG화학, 카카오, 삼성SDI, 현대차다.
