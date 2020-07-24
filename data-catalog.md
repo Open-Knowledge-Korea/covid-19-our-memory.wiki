@@ -46,6 +46,7 @@
 	* 데이터: [한국거래소](http://www.krx.co.kr/main/main.jsp) 데이터
 
 	* 전체: 
+
            * [imf(외환위기) 시기 KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/97.08.01_98.07.31kospi.csv)
 
            * [2020.1.2~7.20.KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/kospi%EC%A7%80%EC%88%98.csv)
