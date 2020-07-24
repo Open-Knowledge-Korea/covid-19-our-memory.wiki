@@ -84,6 +84,8 @@
 
 인천 남구는 이태원 클럽발 보습학원 강사에 의한 n차 감염이 일어났다. 보습학원 강사에 의해 학원을 다니던 고등학생들이 감염되었으며, 남구에서 시작된 감염은 인근 인천 지역의 집단감염으로 이어졌다. 특히 인천에서 감염된 부천 돌잔치 참석자의 경우 택시기사와 사진기사 직업을 겸하고 있었다. 이 사례는 코로나 팬데믹 상황에서 비대면이 가능한 노동자와 비대면이 불가능한 노동자의 상황 차이를 보여준다.
 
+***
+
 [국가통계포털: 정신의료기관 입원환자의 의료보장 현황](http://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&statId=2020002&themaId=F#SelectStatsBoxDiv)
 
 [[BBC]코로나19 사망자 집중된 청도대남병원에 관해 알려진 사실 4가지](https://www.bbc.com/korean/news-51640056)
