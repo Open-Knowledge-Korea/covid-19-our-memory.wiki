@@ -65,4 +65,5 @@
 방문판매업을 고위험 시설로 분류하고자하는 당국의 시도가 있었으나, 가정 및 작은 모임까지는 통제하는 데 한계가 있어 어려운 상황이다. 청와대 청원에는 운영자가 방문 판매업의 어려움을 토로하는 게시글이 실리기도 했다. 
 
 
-
+* 전체 기간
+![전체-기간-청원](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/%EC%A0%84%EC%B2%B4-%EA%B8%B0%EA%B0%84-%EC%B2%AD%EC%9B%90.gif)
