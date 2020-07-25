@@ -1,25 +1,23 @@
 ## 청와대 청원 분석
 
-사회학자 위르겐 하버마스에 따르면 민주주의의 질은 시민들 간 얼마나 활발히 논의되고 숙의를 하는가에 따라 좌우된다. 이러한 관점에 따르면, 현재 [청와대 국민청원 홈페이지](https://www1.president.go.kr/petitions)는 시민의 온라인 공론장으로서 기능한다. 시민들은 각자 특정 주제 및 문제 사안과 관련된 청원을 올려 관심을 유도하고 공론화하며, 청원 동의 수는 관심 및 공감 척도를 나타낸다. 한편 노인 등 온라인에 접근성이 떨어지는 사람들은 참여가 어렵다는 한계가 있으나, 시민의 관심사와 요구 사항을 파악하기 위한 좋은 자료라고 생각되어 분석 자료로 선정하게 되었다.
+하버마스에 따르면 민주주의의 질은 시민들 간 얼마나 활발히 논의되고 숙의를 하는가에 따라 좌우된다고 한다. 현재 [청와대 국민청원 홈페이지](https://www1.president.go.kr/petitions)는 시민의 온라인 공론장으로서 기능한다. 시민들은 각자 특정 주제 및 문제 사안과 관련된 청원을 올려 관심을 유도하고 공론화하며, 청원 동의 수는 관심 및 공감 척도를 나타낸다. 한편 노인 등 온라인에 접근성이 떨어지는 사람들은 참여가 어렵다는 한계가 있으나, 시민의 관심사와 요구 사항을 파악하기 위한 좋은 자료라고 생각되어 분석 자료로 선정하게 되었다.
 
-연구 목적은 코로나 19 기간 동안 어떤 청원이 올라왔는지 살펴보며, 국민들이 주목한 핵심 사안을 알아보기 위함이다. 연구 방법으로 코로나19 관련 청원 글을 웹 크롤링해 자연어 처리하여 WordCloud로 시각화하였다. 또한 주 단위로 기간을 나누어 청와대 청원 데이터의 핵심 단어를 시각화하였다. 이를 통해 청와대 청원에서 코로나19와 관련해 어떤 사건들이 이슈화되었는지를 파악하고자 한다. 
+연구 목적은 코로나 19 기간 동안 어떤 청원이 올라왔는지 살펴보며, 국민들이 주목한 핵심 사안을 알아보기 위함이다. 연구 방법으로 코로나19 관련 청원 글을 스크랩해 자연어 처리(조사어 배제, 토큰화하여 토픽 생성)하여 군집화하였다. 또한 특정기간 산정은 핵심 이벤트에 따라 기간을 나누어 청와대 청원 데이터를 군집화하였으며, 핵심 토픽을 시각화하였다. 이를 통해 특정 기간 동안 코로나19와 관련되어 어떤 것이 청와대 청원에서 이슈화되었는지를 파악하고자 한다. 
 
 ### 청와대 청원 크롤링
 
 검색어는 코로나19의 다양한 변용어인 ‘코로나’, ‘코비드’, ‘covid19’, ‘corona’, ‘covid’, ‘우한폐렴’ 총 6개로, ‘국민청원 및 제안’ 게시판에 검색해 나오는 결과를 수집하였다. 수집 항목은 제목과 청원 시작일, 청원 종료일, 참여인원, 해당 링크와 청원 내용, 청원인이며 답변에 대한 항목은 제외하였다. 
  
-[크롤링 코드 참고](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/code/society/blue-house-petition-analysis/%EA%B5%AD%EB%AF%BC%EC%B2%AD%EC%9B%90_%ED%81%AC%EB%A1%A4%EB%A7%81.ipynb) 
+(크롤링 코드)
+(크롤링 결과)
 
 수집된 청원 결과는 약 3100개로, ‘코로나' 키워드 연관 청원 개수가 압도적으로 많았다. 
 
+### 청와대 청원 군집화
+군집화 과정에서 궁금했던 지점은 청와대 청원 데이터 중 코로나 19와 관련된 청원만 가져올 수 있을까? 였다. 
 
 ### 핵심 토픽 시각화 
-
-[청와대 청원 기간별 워드 클라우드 코드 참조](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/code/society/blue-house-petition-analysis/%EC%B2%AD%EC%99%80%EB%8C%80_%EC%B2%AD%EC%9B%90_%EA%B8%B0%EA%B0%84%EB%B3%84_wordcloud.ipynb)
-
-***
-
-* **2월**
+* 2월
 
 ![wordcloudimage2](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages2.gif)
   
@@ -27,7 +25,7 @@
   ‘우한 폐렴’, ‘중국 바이러스’ 등의 명칭이 특정 지역, 집단을 낙인찍는다는 문제의식이 공유된 후 사람들 사이에서 이를 대체할 명칭으로 ‘신종 코로나 바이러스’를 이용하기 시작했다. 2월 11일 WHO는 바이러스의 공식 명칭을 [COVID-19](ttp://www.monews.co.kr/news/articleView.html?idxno=208240)으로 결정했다. 또한 해외 한인들이 코로나 감염 위험 및 인종차별에 처한다는 소식으로 정부에 대해 한인들을 전세기를 활용해 입국추진해달라는 요청하는 국민 청원이 있었다. 코로나 감염 방지를 위해 마스크 수요가 폭등하면서 ‘마스크 대란'이 일어났다.
 
 
-* **3월**
+* 3월
 
 ![wordcloudimage3](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages3.gif)
 
@@ -35,14 +33,14 @@
 한편 교육부의 [전국 학원에 휴업 권고](https://www.yna.co.kr/view/AKR20200309116000004)에 따라 학원들이 잇달아 문을 닫으면서 청원에서 학원 지원책 요구가 증가했다. 또한 개학이 연기되고 [어린이집 휴원이 연장](https://biz.chosun.com/site/data/html_dir/2020/03/12/2020031201212.html)되면서 아이를 맡길 곳이 없는 맞벌이 부부가 고충을 토로하는 내용과 더불어 가족돌봄 휴가를 쓰게 해달라"라는 내용의 청원이 등장했다.
 
   
-* **4월**
+* 4월
 
 ![wordcloudimage4](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages4.gif)
 
 4월 9일 고3, 중3 학생들이 개학하고, 4월 16일 중3, 고3에 이어서 모든 중고등학생의 온라인 개학이 실시되었다. 전국 초·중·고교의 사상 첫 온라인 개학을 앞두고 화상수업에 필요한 장비인 '웹캠'(컴퓨터용 카메라)을 찾는 사람이 늘면서 [웹캠 품절 대란](https://www.news1.kr/articles/?3893836)이 일었고, 화상 수업에 필요한 장비들을 구비하는 것에 어려움이 있는 [저소득층에 대한 우려가 표출](https://news.joins.com/article/23745996)되기도 하였다. 또한 첫 시행에 시스템 불안 등 [문제점]((http://www.edujin.co.kr/news/articleView.html?idxno=32740))과 더불어 [장애학생을 위한 준비 미흡](http://beminor.com/detail.php?number=14577) 문제가 제기되면서 이에 대해 해결안을 요구하는 청원과 초등학생에 대한 개학 촉구 청원도 진행되었다. 
 
 
-* **5월**
+* 5월
 
 ![wordcloudimage5](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages5.gif)
 
@@ -51,14 +49,14 @@
 [등교 관련](https://www.etnews.com/20200511000408)
 
 
-* **6월**
+* 6월
 
 ![wordcloudimage6](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages6.gif)
 
 6월의 ‘아이' 키워드는 아동 학대 사건에 대해 엄중한 처벌을 요구하는 청원과 관련된다. 9시간 동안 가방에 갇혀 있던 아이가 숨지는 사건이 알려지면서 여타 가정폭력과 아동학대 관련 사건들에 대한 심각성이 제기되었다. 코로나19로 인해 지자체의 인력 부족으로 사회 취약계층 모니터링에 소홀했다는 지적도 제시되었다.  
 개학에 대한 우려가 지속되는 가운데 한편으로는 각종 자격증 시험이 취소되고 줄줄이 연기됨에 따라  [공무원 시험의 연기를 요청](https://www.sedaily.com/NewsVIew/1Z2Q1VKC3H)하는 청원이 등장하기도 하였으며, 이와는 반대로 시험 연기를 참을 수 없으니 재개시켜달라는 요구도 존재했다. 
 
-* **7월**
+* 7월
 
 ![wordcloudimage7](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages7.gif)
 
