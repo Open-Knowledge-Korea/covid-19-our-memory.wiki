@@ -13,10 +13,9 @@
 
 수집된 청원 결과는 약 3100개로, ‘코로나' 키워드 연관 청원 개수가 압도적으로 많았다. 
 
-### 청와대 청원 군집화
-군집화 과정에서 궁금했던 지점은 청와대 청원 데이터 중 코로나 19와 관련된 청원만 가져올 수 있을까? 였다. 
 
 ### 핵심 토픽 시각화 
+
 * 2월
 
 ![wordcloudimage2](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages2.gif)
