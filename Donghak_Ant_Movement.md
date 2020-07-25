@@ -1,6 +1,6 @@
 # 동학개미운동
 
-[분석 코드](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/code/economy/Covid19_Donghak_Ant_Movement.ipynb)
+### [분석 코드](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/code/economy/Covid19_Donghak_Ant_Movement.ipynb): jupyter notebook을 통해 pandas, numpy, matplotlib을 이용해 분석했다.
 
  동학개미운동은 3월 6일 유튜브 채널 '소소하게크게'에서 ['동학개미운동! 10조 매수, 개인투자자들의 혁명, 이번엔 다르다'](https://www.youtube.com/watch?v=p6HfV5o20Tk) 개인 투자자들의 순매수 증가를 동학농민운동(동학혁명)에 비유되어 나온 신조어다. 3월 13일 뉴스1에서 [''삼성전자 이삭줍기''동학개미운동'패러디 봇물...기회는 지금?'](https://www.news1.kr/articles/?3871793) 에서 처음 기사화되었다.
 
