@@ -1,6 +1,7 @@
-# 정부 대응 
-* yong27/coronadaily의 코로나19 감염현황 데이터 일일분석(~6.19)을 기반으로 7.23까지를 추가적으로 수집하여 '일간시도별 확진자수'를 마련하였다. 
-* 해당 데이터를 기반으로 확진자 수, 격리해제 수 데이터를 가공하여 각각 ‘누적 확진자 수.xlsx’, ‘1-2) 누적 확진자 추이 & 2-1) 지역별 누적 확진자 수.xlsx’, ‘데이터셋1.xlsx, 데이터셋2.xlsx’ 를 만들었다.
+# 정부 정책 및 대응 데이터 <a href ="https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/mainevent">링크</a>
+
+* yong27/coronadaily의 코로나19 감염현황 데이터 일일분석(~6.19)을 기반으로 7.23까지를 추가적으로 수집하여 '<a href="https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/mainevent/%EC%9D%BC%EA%B0%84%EC%8B%9C%EB%8F%84%EB%B3%84%ED%99%95%EC%A7%84%EC%9E%90%EC%88%98.xlsx">일간시도별 확진자수</a>'를 마련하였다. 
+* 해당 데이터를 기반으로 확진자 수, 격리해제 수 데이터를 가공하여 각각 ‘<a href = "https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/mainevent/%EB%88%84%EC%A0%81%20%ED%99%95%EC%A7%84%EC%9E%90%20%EC%88%98.xlsx">누적 확진자 수.xlsx</a>’, ‘<a href = "https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/mainevent/1-2)%20%EB%88%84%EC%A0%81%20%ED%99%95%EC%A7%84%EC%9E%90%20%EC%B6%94%EC%9D%B4%20%26%202-1)%20%EC%A7%80%EC%97%AD%EB%B3%84%20%EB%88%84%EC%A0%81%20%ED%99%95%EC%A7%84%EC%9E%90%20%EC%88%98.xlsx">1-2) 누적 확진자 추이 & 2-1) 지역별 누적 확진자 수.xlsx</a>’, ‘<a href ="https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/mainevent/%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%85%8B1.xlsx">데이터셋1.xlsx</a>, <a href ="https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/mainevent/%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%85%8B2.xlsx">데이터셋2.xlsx</a>’ 를 만들었다.
 * ‘dataset.xlsx’은 해외유입과 지역 발생 수 데이터를 가공하여 분석에 활용했다.
 
 # 사회 데이터 [링크](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/society)
