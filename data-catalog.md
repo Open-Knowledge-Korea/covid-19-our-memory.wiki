@@ -111,7 +111,7 @@
     
      * 등교수업 조정현황 데이터:
 
-          * 원데이터: [교육부-보도자료-등교수업현황자료](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/education/go%20to%20school/%EB%93%B1%EA%B5%90%EC%88%98%EC%97%85%20%ED%98%84%ED%99%A9%20%EC%9E%90%EB%A3%8C) 
+          * 원데이터: [교육부-보도자료-등교수업현황자료](https://www.moe.go.kr/boardCnts/list.do?boardID=294&m=020402&s=moe) 
 
           * 교육부에서 공개한 등교수업현황자료를 수집 후, 등교수업 조정현황 데이터 추출하여 xlsx형식으로 구축했다.
 
