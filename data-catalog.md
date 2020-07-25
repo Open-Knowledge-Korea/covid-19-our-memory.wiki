@@ -42,7 +42,7 @@
 # 경제 데이터 링크
 
 * 고용동향:
- 	* 데이터: 
+ 	* 데이터: [통계청 고용동향 6월](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EA%B3%A0%EC%9A%A9%EB%8F%99%ED%96%A5/ssec2006.xls)
 
 	* 전체: 고용동향(1월-6월)에서 전체 취업자 수, 고용률, 실업자 수, 실업률 수치, 일시휴직자, 확산실업률을 정리해 시각화한 자료
 
