@@ -30,7 +30,7 @@
 		* 확진자 인구 산업별 데이터 merge.ipynb : 시군구별 확진자수와 인구대비 산업체수, 인구대비 종사자수, 총 산업체수 등의 데이터를 취합하기 위한 코드.
 		* 최종 대분류 산업별 데이터 : 취합한 데이터를 산업체 대분류로 나눈 데이터.
 		* 최종 소분류 산업별 데이터 : 취합한 데이터를 산업체 소분류로 나눈 데이터.
-		* 상관계수 측정 코드 : 시군구별로 인구대비 산업체 종사자수와 확진자수의 상관관계, 인구대비 산업체수와 확진자수의 상관관계 등을 알아보기 위한 ipynb 코드와, 그 결과인 csv파일이 있음.
+		* 상관계수 이측정 코드 : 시군구별로 인구대비 산업체 종사자수와 확진자수의 상관관계, 인구대비 산업체수와 확진자수의 상관관계 등을 알아보기 위한 ipynb 코드와, 그 결과인 csv파일 있음.
 			
 	
 # 경제 데이터 링크
@@ -47,7 +47,7 @@
 
 	* 전체: 
 
-        * [imf(외환위기) 시기 KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/97.08.01_98.07.31kospi.csv)
+        * [imf(외환위기) 시기 KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/97.08.01_98.07.31kospi.csv): matplotlib으로 시각화 하여
 
         * [2020.1.2~7.20.KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/kospi%EC%A7%80%EC%88%98.csv)
 
