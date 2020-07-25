@@ -74,7 +74,7 @@
 
 [[8.3 포스트 코로나의 환경 대책]]
 
-[[8.4 환경 자료 정리 최종본]]
+[8.4 환경 자료 정리 최종본](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/environment/%EA%B8%B0%ED%83%80/COVID19-ENVIRONMENT%20FINAL.xlsx)
 
 ## 4. 시각화
 
