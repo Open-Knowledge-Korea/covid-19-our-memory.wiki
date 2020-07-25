@@ -76,8 +76,8 @@
 
 [8.4 환경 자료 정리 최종본](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/environment/%EA%B8%B0%ED%83%80/COVID19-ENVIRONMENT%20FINAL.xlsx)
 
-## 4. 시각화
+## 9. 시각화
 
-[[4.1 타임라인|timeline]]
+[[9.1 타임라인|timeline]]
 
-[[4.2 스토리맵|storymap]]
+[[9.2 스토리맵|storymap]]
