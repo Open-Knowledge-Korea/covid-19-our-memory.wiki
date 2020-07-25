@@ -142,11 +142,11 @@
 
           * 질병관리본부에서 공개한 데이터를 수집, 날짜를 기준으로 추합하여 데이터 구축
 
-* [문화 데이터](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/culture)
-
-문화 데이터 링크
+# [문화 데이터](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/culture)
 
 * **기타 폴더**
+
+한국온라인광고협회: 2020년 디지털미디어트렌드 보고서로, 참고하였다.
 
 * **영화산업 데이터**
 
