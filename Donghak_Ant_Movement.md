@@ -115,10 +115,6 @@
 [코로나 19로 예측할 수 없는 하락장](http://biz.heraldcorp.com/view.php?ud=20200313000193)
 
 ***
-[7.1 서론](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/wiki/%EC%84%9C%EB%A1%A0)
-
-[7.2 고용동향](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/wiki/%EA%B3%A0%EC%9A%A9%EB%8F%99%ED%96%A5)
-
 [7.3 업종별 동향(매출 소비)](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/wiki/%EC%97%85%EC%A2%85%EB%B3%84-%EB%8F%99%ED%96%A5%28%EB%A7%A4%EC%B6%9C-%EC%86%8C%EB%B9%84%29)
 
 [7.5 결론](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/wiki/%EA%B2%B0%EB%A1%A0)
