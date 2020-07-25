@@ -105,21 +105,28 @@
 * **온실가스 처리 통계**
      * 가공 data: '국가 온실가스 배출 추이' 연도별 데이터(1990~2017)년 분석. 총배출량만 분석하였음, 'Energy related CO2 emissions, 1990-2019'
 
-# 교육 데이터 링크
-* **등교수업 조정현황 데이터**:
-     * 가공 data: [교육부-보도자료-등교관련현황](https://www.moe.go.kr/boardCnts/list.do?boardID=294&m=020402&s=moe) 
-     * 교육부에서 공개한 등교수업현황자료를 수집 후, 등교수업 조정현황 데이터 추출하여 xlsx형식으로 구축했다.
+# [교육 데이터 링크](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/education)
 
+* [**등교수업 현황**](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/education/go%20to%20school)
+    
+     * 등교수업 조정현황 데이터:
 
+          * 원데이터: [교육부-보도자료-등교수업현황자료](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/education/go%20to%20school/%EB%93%B1%EA%B5%90%EC%88%98%EC%97%85%20%ED%98%84%ED%99%A9%20%EC%9E%90%EB%A3%8C) 
 
-* **날짜별 지역별 등교수업 조정현황 데이터**:
-     * 교육부에서 공개한 등교수업현황자료를 수집 후, xlsx형식 구축했고 이후 한 파일에 날짜별로 추합하여 날짜별 등교수업 조정현황 데이터를 구축했다.
-교육부-보도자료
-(https://www.moe.go.kr/boardCnts/list.do?boardID=294&m=020402&s=moe)
+          * 교육부에서 공개한 등교수업현황자료를 수집 후, 등교수업 조정현황 데이터 추출하여 xlsx형식으로 구축했다.
 
-* **날짜별 시군구별 등교수업 조정 현황 데이터**:
-     * 기존의 날짜별 등교수업 조정현황 데이터를 지역구분을 시,군,구로 세분화하여 데이터 구축 
+     * 날짜별 지역별 등교수업 조정현황 데이터:
 
-* **날짜별 지역 확진현황 데이터**:
-     * 가공 data:[질병 관리본부-보도자료의 코로나바이러스감염증-19 국내 발생 현황](https://www.cdc.go.kr/board/board.es?mid=a20501000000&bid=0015)
-     * 질병관리본부에서 공개한 데이터를 수집, 날짜를 기준으로 추합하여 데이터 구축
+          * 교육부에서 공개한 등교수업현황자료를 수집 후, xlsx형식 구축했고 이후 한 파일에 날짜별로 추합하여 날짜별 등교수업 조정현황 데이터를 구축했다.
+       
+
+     * 날짜별 시군구별 등교수업 조정 현황 데이터:
+
+          * 기존의 날짜별 등교수업 조정현황 데이터를 지역구분을 시,군,구로 세분화하여 데이터 구축 
+
+* [**코로나 19 지역 확진현황**](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/education/local%20infection)
+
+     * 날짜별 지역 확진현황 데이터:
+          * 원데이터 : [질병 관리본부-보도자료의 코로나바이러스감염증-19 국내 발생 현황](https://www.cdc.go.kr/board/board.es?mid=a20501000000&bid=0015)
+
+          * 질병관리본부에서 공개한 데이터를 수집, 날짜를 기준으로 추합하여 데이터 구축
