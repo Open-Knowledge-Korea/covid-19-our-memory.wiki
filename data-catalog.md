@@ -85,7 +85,6 @@
      * 수원시 raw data: 이미지 파일 xlsx로 변환. 
 
 * **온실가스 처리 통계**
-     * 가공 data: '국가 온실가스 배출 추이' 연도별 데이터(1990~2017)년 분석. 총배출량만 분석하였음, 'Energy related CO2 emissions, 1990-2019'# 사회 데이터 [링크](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/society)
-
+     * 가공 data: '국가 온실가스 배출 추이' 연도별 데이터(1990~2017)년 분석. 총배출량만 분석하였음, 'Energy related CO2 emissions, 1990-2019'
 
 	
