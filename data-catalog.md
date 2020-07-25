@@ -1,3 +1,8 @@
+# 정부 대응 
+* yong27/coronadaily의 코로나19 감염현황 데이터 일일분석(~6.19)을 기반으로 7.23까지를 추가적으로 수집하여 '일간시도별 확진자수'를 마련하였다. 
+* 해당 데이터를 기반으로 확진자 수, 격리해제 수 데이터를 가공하여 각각 ‘누적 확진자 수.xlsx’, ‘1-2) 누적 확진자 추이 & 2-1) 지역별 누적 확진자 수.xlsx’, ‘데이터셋1.xlsx, 데이터셋2.xlsx’ 를 만들었다.
+* ‘dataset.xlsx’은 해외유입과 지역 발생 수 데이터를 가공하여 분석에 활용했다.
+
 # 사회 데이터 [링크](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/society)
 
 * **기타 폴더** : 
