@@ -45,9 +45,9 @@
 
 * 업종별 동향(매출 소비):
 
- 	* 데이터: [(보도자료)2020년 14분기_가계동향조사 결과](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EC%97%85%EC%A2%85%EB%B3%84%20%EB%8F%99%ED%96%A5%5B%EB%A7%A4%EC%B6%9C-%EC%86%8C%EB%B9%84%5D/(%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C)2020%EB%85%84%2014%EB%B6%84%EA%B8%B0_%EA%B0%80%EA%B3%84%EB%8F%99%ED%96%A5%EC%A1%B0%EC%82%AC%20%EA%B2%B0%EA%B3%BC.hwp) 데이터
-        * 전체: 소득부문과 지출부문을 통합 및 개편한 조사 내용으로, 가계의 소득 및 지출 통계와 소득과 지출을 연계한 가계수지 지표(평균소비 성향, 흑자율 등)를 분석한 결과
-        * 업종별: 업종별 가구당 월평균 소비지출 중 전년동월대비 증감률이 얼마나 늘었고, 줄었는지를 중점적으로 분석
+ 	* 데이터: [(보도자료)2020년 14분기_가계동향조사 결과](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EC%97%85%EC%A2%85%EB%B3%84%20%EB%8F%99%ED%96%A5%5B%EB%A7%A4%EC%B6%9C-%EC%86%8C%EB%B9%84%5D/(%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C)2020%EB%85%84%2014%EB%B6%84%EA%B8%B0_%EA%B0%80%EA%B3%84%EB%8F%99%ED%96%A5%EC%A1%B0%EC%82%AC%20%EA%B2%B0%EA%B3%BC.hwp)
+	* 전체: 소득부문과 지출부문을 통합 및 개편한 조사 내용으로, 가계의 소득 및 지출 통계와 소득과 지출을 연계한 가계수지 지표(평균소비 성향, 흑자율 등)를 분석한 결과
+	* 업종별: 업종별 가구당 월평균 소비지출 중 전년동월대비 증감률이 얼마나 늘었고, 줄었는지를 중점적으로 분석
 
 
         * 데이터: [2020년 3월 및 1분기 온라인쇼핑 동향](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EC%97%85%EC%A2%85%EB%B3%84%20%EB%8F%99%ED%96%A5%5B%EB%A7%A4%EC%B6%9C-%EC%86%8C%EB%B9%84%5D/2020%EB%85%84%203%EC%9B%94%20%EB%B0%8F%201%EB%B6%84%EA%B8%B0%20%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%87%BC%ED%95%91%20%EB%8F%99%ED%96%A5.pdf)
