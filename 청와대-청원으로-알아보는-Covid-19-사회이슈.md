@@ -8,8 +8,7 @@
 
 검색어는 코로나19의 다양한 변용어인 ‘코로나’, ‘코비드’, ‘covid19’, ‘corona’, ‘covid’, ‘우한폐렴’ 총 6개로, ‘국민청원 및 제안’ 게시판에 검색해 나오는 결과를 수집하였다. 수집 항목은 제목과 청원 시작일, 청원 종료일, 참여인원, 해당 링크와 청원 내용, 청원인이며 답변에 대한 항목은 제외하였다. 
  
-(크롤링 코드)
-(크롤링 결과)
+[크롤링 코드](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/code/society/blue-house-petition-analysis/%EA%B5%AD%EB%AF%BC%EC%B2%AD%EC%9B%90_%ED%81%AC%EB%A1%A4%EB%A7%81.ipynb) 
 
 수집된 청원 결과는 약 3100개로, ‘코로나' 키워드 연관 청원 개수가 압도적으로 많았다. 
 
