@@ -36,15 +36,16 @@
 # 경제 데이터 링크
 
 * 고용동향:
-	* 데이터: 
+ 	* 데이터: 
 
 	* 전체: 고용동향(1월-6월)에서 전체 취업자 수, 고용률, 실업자 수, 실업률 수치, 일시휴직자, 확산실업률을 정리해 시각화한 자료
 
 	* 산업별: 고용동향(1월-6월)에서 산업별 취업자 증감률을 정리해 시각화한 자료
 
+
 * 업종별 동향(매출 소비):
 
-        * 데이터: [(보도자료)2020년 14분기_가계동향조사 결과](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EC%97%85%EC%A2%85%EB%B3%84%20%EB%8F%99%ED%96%A5%5B%EB%A7%A4%EC%B6%9C-%EC%86%8C%EB%B9%84%5D/(%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C)2020%EB%85%84%2014%EB%B6%84%EA%B8%B0_%EA%B0%80%EA%B3%84%EB%8F%99%ED%96%A5%EC%A1%B0%EC%82%AC%20%EA%B2%B0%EA%B3%BC.hwp) 데이터
+* 데이터: [(보도자료)2020년 14분기_가계동향조사 결과](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EC%97%85%EC%A2%85%EB%B3%84%20%EB%8F%99%ED%96%A5%5B%EB%A7%A4%EC%B6%9C-%EC%86%8C%EB%B9%84%5D/(%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C)2020%EB%85%84%2014%EB%B6%84%EA%B8%B0_%EA%B0%80%EA%B3%84%EB%8F%99%ED%96%A5%EC%A1%B0%EC%82%AC%20%EA%B2%B0%EA%B3%BC.hwp) 데이터
 
         * 전체: 소득부문과 지출부문을 통합 및 개편한 조사 내용으로, 가계의 소득 및 지출 통계와 소득과 지출을 연계한 가계수지 지표(평균소비 성향, 흑자율 등)를 분석한 결과
 
@@ -108,4 +109,3 @@
 * **온실가스 처리 통계**
      * 가공 data: '국가 온실가스 배출 추이' 연도별 데이터(1990~2017)년 분석. 총배출량만 분석하였음, 'Energy related CO2 emissions, 1990-2019'
 
-	
