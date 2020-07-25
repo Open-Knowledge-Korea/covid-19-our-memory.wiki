@@ -47,13 +47,13 @@
 
 	* 전체: 
 
-          * [imf(외환위기) 시기 KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/97.08.01_98.07.31kospi.csv)
+        * [imf(외환위기) 시기 KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/97.08.01_98.07.31kospi.csv)
 
-          * [2020.1.2~7.20.KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/kospi%EC%A7%80%EC%88%98.csv)
+        * [2020.1.2~7.20.KOSPI지수](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/kospi%EC%A7%80%EC%88%98.csv)
 
-          * [2020년 투자자별 KOSPI 실적](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/kospi%ED%88%AC%EC%9E%90%EC%9E%90%EB%B3%84%20%EC%8B%A4%EC%A0%81%EA%B7%B8%EB%9E%98%ED%94%84.xls)
+        * [2020년 투자자별 KOSPI 실적](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/kospi%ED%88%AC%EC%9E%90%EC%9E%90%EB%B3%84%20%EC%8B%A4%EC%A0%81%EA%B7%B8%EB%9E%98%ED%94%84.xls)
 
-          * [외국인kospi보유량추이](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/%EC%99%B8%EA%B5%AD%EC%9D%B8kospi%EB%B3%B4%EC%9C%A0%EB%9F%89%EC%B6%94%EC%9D%B4.csv)
+        * [외국인kospi보유량추이](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/data/economy/%EB%8F%99%ED%95%99%EA%B0%9C%EB%AF%B8%EC%9A%B4%EB%8F%99/%EC%99%B8%EA%B5%AD%EC%9D%B8kospi%EB%B3%B4%EC%9C%A0%EB%9F%89%EC%B6%94%EC%9D%B4.csv)
 
 
 # [환경 데이터 ](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/tree/master/data/environment)
