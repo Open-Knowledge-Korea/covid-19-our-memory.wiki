@@ -66,4 +66,6 @@
 
 
 * 전체 기간
+
+
 ![전체-기간-청원](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/%EC%A0%84%EC%B2%B4-%EA%B8%B0%EA%B0%84-%EC%B2%AD%EC%9B%90.gif)
