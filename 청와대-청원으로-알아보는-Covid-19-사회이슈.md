@@ -15,6 +15,10 @@
 
 ### 핵심 토픽 시각화 
 
+[청와대 청원 기간별 워드 클라우드 코드 참조](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/code/society/blue-house-petition-analysis/%EC%B2%AD%EC%99%80%EB%8C%80_%EC%B2%AD%EC%9B%90_%EA%B8%B0%EA%B0%84%EB%B3%84_wordcloud.ipynb)
+
+***
+
 * 2월
 
 ![wordcloudimage2](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/wordcloudimages/wordcloudimages2.gif)
