@@ -65,3 +65,10 @@
 
 
 ![전체-기간-청원](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/blob/master/wiki/society/%EC%A0%84%EC%B2%B4-%EA%B8%B0%EA%B0%84-%EC%B2%AD%EC%9B%90.gif)
+
+***
+
+[6.3 재난 불평등: 재난은 평등한가?](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/wiki/%EC%9E%AC%EB%82%9C-%EB%B6%88%ED%8F%89%EB%93%B1-%3A-%EC%9E%AC%EB%82%9C%EC%9D%80-%ED%8F%89%EB%93%B1%ED%95%9C%EA%B0%80%3F)
+
+[6.4 사회 키워드 기사 아카이브](https://github.com/Open-Knowledge-Korea/covid-19-our-memory/wiki/%EC%82%AC%ED%9A%8C-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B8%B0%EC%82%AC-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C) 
+
