@@ -6,4 +6,3 @@
 
 타임라인은 <a href = "https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1XMbj8-VKWbgDWJWmMOqUgMEgNleufj6X7wfBMaw2jpM&font=Default&lang=en&initial_zoom=2&height=650">이 곳</a>에서 확인할 수 있다.
 
-MOVE TO TimeLine "<a href = "https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1XMbj8-VKWbgDWJWmMOqUgMEgNleufj6X7wfBMaw2jpM&font=Default&lang=en&initial_zoom=2&height=650">COVID-19 : 우리의 기억</a>"
