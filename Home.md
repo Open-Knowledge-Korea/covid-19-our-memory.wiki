@@ -80,4 +80,4 @@
 
 [[9.1 타임라인|timeline]]
 
-[[9.2 스토리맵|storymap]]
+[9.2 스토리맵](https://uploads.knightlab.com/storymapjs/8a7b9ec36acc97650adcaa9747e3c5df/team-cayley/draft.html)
